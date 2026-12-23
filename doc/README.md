@@ -21,6 +21,8 @@ Pages marked *(site)* are published on the documentation site only.
   step-by-step install, assuming no prior Kubernetes or Helm experience. Start here.
 - [Install with kubectl](./deployment/install_with_kubectl.md)
 - [Migrate from the StarRocks operator](./deployment/migrate-from-starrocks-howto.md)
+- [Air-gapped environments](./deployment/air_gapped_howto.md) — what crosses the boundary, what
+  the control plane calls, and how a support bundle leaves.
 - [Console data volume](https://docs.phoenixdata.ai/Anywhere/deployment/console_data_volume/) *(site)*
 - [Use MinIO for shared data](https://docs.phoenixdata.ai/Anywhere/deployment/use_minio_for_shared_data_howto/) *(site)*
 - [Multiple availability zones](./deployment/deploy_multi_az_howto.md)
